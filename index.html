@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Stillcue Documents</title>
+  <meta name="description" content="Official privacy, terms, and support documents for Stillcue.">
+  <style>
+    :root { --bg:#f8f7f3; --text:#181a18; --muted:#666a64; --line:#dddbd4; --link:#235f54; }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#131513; --text:#f0f1ec; --muted:#adb2aa; --line:#30342f; --link:#8bc8b6; }
+    }
+    * { box-sizing:border-box; }
+    body { max-width:760px; margin:0 auto; padding:64px 24px; background:var(--bg); color:var(--text);
+      font:17px/1.65 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    h1 { margin:0 0 12px; font:500 clamp(42px,8vw,68px)/1.05 ui-serif,Georgia,serif; letter-spacing:-.035em; }
+    p { color:var(--muted); }
+    nav { display:grid; gap:0; margin-top:48px; border-top:1px solid var(--line); }
+    nav a { display:flex; justify-content:space-between; padding:22px 0; border-bottom:1px solid var(--line);
+      color:var(--text); font-weight:650; text-decoration:none; }
+    nav a::after { content:"→"; color:var(--link); }
+    nav a:hover { color:var(--link); }
+    footer { margin-top:56px; color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Stillcue</h1>
+    <p>Official product documents.</p>
+    <nav aria-label="Stillcue documents">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </main>
+  <footer>Last updated July 30, 2026</footer>
+</body>
+</html>
